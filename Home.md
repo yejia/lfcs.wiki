@@ -1,1 +1,1 @@
-[Life Framework applied to Computer Science](/wiki/lfcs)
+[Life Framework applied to Computer Science](/yejia/lfcs/wiki/lfcs)
