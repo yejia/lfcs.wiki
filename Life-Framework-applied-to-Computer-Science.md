@@ -172,7 +172,7 @@ Relaxing of SOAP to REST: humans are usually part of computation, and should be 
 ## Layering: 
 
 
-#### **Cache: **Cache is a virtual layer of virtual states.
+#### Cache: Cache is a virtual layer of virtual states.
 
 You can have as many virtual layers as you want.
 
@@ -384,7 +384,7 @@ ACID issues:...
 Nosql: sacrifice on sql and ACID
 
 
-### **Extensibility: **evolution of adaptivity of life centers
+### Extensibility: evolution of adaptivity of life centers
 
 Solutions:
 
