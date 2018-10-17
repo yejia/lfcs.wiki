@@ -80,6 +80,8 @@ In oo model, you need to have clear life centers. So usually you make one entity
 
 So OOP was regarded like the Bible for decades in the past, which turned out to be just a hype. OO is a bit off, and doesn't actually model well. To do effective design in programming, you can just focus on centers with properties to change. e.g. data/states, how they should be changed, and parallel such change with time. The key is telling a good story. 
 
+What OO are thinking should actually be done by agents, the actor model. For example, like in the airport, the conveyor belt just carry the items of baggage so people know to go there to find their baggage. To model it with programming, you just make an artifact like the conveyor belt and put people's baggage (in digital form of course) on it. You don't need an agent-like object to model the conveyor belt. People, however, are like agents, and can walk around and respond to things. JINI, the idea of flying objects, is actually about agent.
+
 So xml and OO as life center models are not quite the same. XML has attributes, which function very much like tag (tag as the web2.0 tag) so u can select elements based on attributes. Also u can have an xml without schema, this is quite like [Properties patterns](http://steve-yegge.blogspot.com/2008/10/universal-design-pattern.html), where you can just have an object without having to define the class (the so called object template). Also xml don't quite have map data type (attributes cannot have complex values).
 
 In general, using OO for modeling can be more flexible than xml. But for data itself, you can use relational or nosql(documents or key/value pairs) to model it.
