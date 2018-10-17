@@ -532,7 +532,7 @@ Human mind might be specially tuned toward tree like structure, at least it is e
 
 Microservices is intended to be the programming paradigm that we use to program with services of snippets, tags, and so on.
 
-For more details, please read [Microservices Architecture Design for Knowledge Engine](https://docs.google.com/document/d/1DpWwfn_aCABobv5wTb86IcPwJPreVAfrJyFfJQ-fFe8/edit)
+For more details, please read [Microservices Architecture Design for Knowledge Engine](https://github.com/yejia/lfcs/wiki/Microservices-Architecture-Design-for-Knowledge-Engine)
 
 
 # Reading List
