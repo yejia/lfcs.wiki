@@ -125,7 +125,7 @@ GRASP
 
 ## Microservices
 
-Microservices might be the infrastructure for the new programming paradigm, and running on top of human data (info? knowledge?). This might be particularly suited for building consciousness software, which is for domains that are consciousness heavy. For more, read on [Microservices Architecture Design for Knowledge Engine](https://docs.google.com/document/d/1DpWwfn_aCABobv5wTb86IcPwJPreVAfrJyFfJQ-fFe8)
+Microservices might be the infrastructure for the new programming paradigm, and running on top of human data (info? knowledge?). This might be particularly suited for building consciousness software, which is for domains that are consciousness heavy. For more, read on [Microservices Architecture Design for Knowledge Engine](https://github.com/yejia/lfcs/wiki/Microservices-Architecture-Design-for-Knowledge-Engine)
 
 Microservice language like jolie makes communication protocol (http, tcp/ip...), concurrent and parallel just underlying running infrastructure ("machine"), so you just focus on building your abstraction model with microservices.
 
