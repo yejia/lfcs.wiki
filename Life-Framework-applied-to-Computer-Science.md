@@ -346,7 +346,7 @@ Log
 
 Alert
 
-Performance and availability are actually the same thing. Not available is just the worst of performance. Scalability and extensibility, however, are two aspects of how the system can respond to changes: either change in external pressure or more varied needs, or we can say more users in term of volume or diversity. So scalability and extensibility, are what we humans usually identify as life. So below we examine how the degree of life of a system can be improved.
+**Performance and availability are actually the same thing. Not available is just the worst of performance. Scalability and extensibility, however, are two aspects of how the system can respond to changes: either change in external pressure or more varied needs, or we can say more users in term of volume or diversity. So scalability and extensibility, are what we humans usually identify as life. So below we examine how the degree of life of a system can be improved.**
 
 ### **Scalability**: the ability to throw more horsepower into it
 
@@ -536,6 +536,8 @@ For more details, please read [Microservices Architecture Design for Knowledge E
 
 
 # Reading List
+
+Nature of Order: http://www.natureoforder.com/
 
 Prototype-based programming: [https://en.wikipedia.org/wiki/Prototype-based_programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
 
