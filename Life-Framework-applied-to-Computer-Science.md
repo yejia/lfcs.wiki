@@ -50,6 +50,7 @@ More... TODO:
 
 # Abstraction on various layers
 
+How can we model life centers on various layers? 
 
 ## Data Structure level
 
@@ -237,6 +238,7 @@ Repetition achieve redundancy: duplicated copies (cluster, backup) (for performa
 
 # Criteria evaluating a life system: how life centers work together to build a system of a high degree of life
 
+For a system, a higher degree of life usually mean that it performs faster, can respond to higher demands or more varieties of demands, which for software system translate to Performance, Availability, Scalability, and Extensibility.
 
 ## How they perform under a high volume of concurrent requests
 
@@ -294,7 +296,7 @@ Concurrent writing/reading
 
 RAID VS. HDFS
 
-
+Scalability
 ### **Availability**: 
 
 Solution: the principle is don't bind things into one, split them, protect crucial ones, and provide alternative paths, provide fallback, monitor (heartbeat, watcher)
