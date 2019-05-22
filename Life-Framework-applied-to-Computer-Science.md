@@ -3,12 +3,39 @@
 
 ---- How we understand CS as a whole and how we can teach such an understanding
 
-Here we apply [Life Framework](http://www.opensourcelearning.org/theory-life-framework/) to our understanding of Computer Science. And through this, we can condense our understanding of vast number of topics in CS to just a very small core, and such a core will be central to our teaching of CS and Software Programming.
+Here we apply [Life Framework](http://www.opensourcelearning.org/theory-life-framework/) to our understanding of Computer Science. And through this, we can condense our understanding of a vast number of topics in CS to just a very small core, and such a core will be central to our teaching of CS and Software Programming.
 
 
 # Intro
 
+What is programming? In term of Life Center, a terminology we borrowed from Christopher Alexander, programming is to program life centers. For example, the data structure “list” (as in Python) provide ways to manage a list of life centers. The Life Center here can be anything. Life Center, as used  by  Christopher Alexander, has a very broad meaning. The way I look at it is: we human beings, as life ourselves, can recognize life. Whatever we can recognize is a life center. So in Computer Science or in Programming, it can be s group of servers, a group of web sessions, a list of database records, a group of files, and etc. When we need to manage a group of life centers, we can use the data structure “list” to manage them. When we need to work on relationship among life centers, we usually use “graph” (“tree” being a kind of graph) to manage them.
+
+In CS or Programming, we also create life centers. We build software. Building software is to create life. Software can be looked at as a Life System of Life Centers. What life centers a life system has, how they are composed together, how they work together to accomplish the purposes/goals/missions of the software or meet the needs of the external determine the Degree of Life.  Again, Degree of Life is a term borrowed from Christopher Alexander’s book Nature of Order. 
+
+For those familiar with software programming, probably you can immediately think of these things as life centers: database tables, xml files, objects in the object oriented programming languages, and so on. In Life Framework, we say we use these different things to model life centers on different layers. If we think of Computer Science or Software Programming as a bridge between physical science and human science, there are many layers in between. For example, database table is a bit more towards the physical world or the machine end, while the xml or objects is more towards the human beings end. 
+
 Life Framework uses the concept of Life Center of [Christopher Alexander](http://www.patternlanguage.com/ca/ca.html), trying to interpret and understand Computer Science and Software Programming in term of a life system. For example, **what life centers there are, or how many layers, the relation btw centers, and btw layers.**
+
+Why, you might ask, do we need to look at CS or Programming in this way? Are we just merely creating some new terminologies to add to the world already full of various terminologies? As Christopher Alexander eloquently elaborated in his four big volumes of book Nature of Order, it means a lot. Here I try to provide my rationals, many of which might overlap with what CA said.  
+
+First of all, it is very challenging for an individual to correctly perceive the relation between the individual and the group. This is true in western cultures, as well in oriental cultures. What is the Self? How does the self work with others around? This is at the center of every culture, and different cultures  handled it differently. It is a very complicated thing. However, with Life Centers and Life Systems built of Life Centers, we can help people look deeply into this. 
+
+CS or Software Programming is large and contains multitudes. As mentioned earlier, CS is a bridge btw physical world and human world, and thus also btw physical science and human science. It is very challenging for an individual to grasp all the topics and skills of CS/Programming and melt them all together. However, by Life Center, we are able to bring all topics of  CS/Programming under a single perspective, which means all things in  CS/Programming are talking about life centers, are study of life centers, are helping us understand better of life centers. And such knowledge can be applied to many other fields, probably all other fields. CS/Programming can be a fundamental science, more fundamental than mathematics. 
+
+So in this long essay, I plan to illustrate how Life Center can be applied to unite all topics of  CS/Programming. In other essays, I will demonstrate how Life Center can be used to unite Education, Management, Business, Biology, Math, Physics and so on. 
+
+Another reason that bringing in the concept of Life Center is very important for the development of  CS/Programming is that, as CA said, we need to bring back human feelings in our construction of our world. CA is talking about architecture. In the world of building software, we also need this. Software probably has become the most important infrastructure of our current world. The problems of architecture CA presented in Nature of Order also exist in the software world. It is safe to say that even our humanity hinge on whether we can successfully bring back our sense our feelings to building of our world. And in this essay, I am going to show how the feel of life center is actually a very powerful tool we need to employ. 
+
+Nowadays as software becoming more and more universal in everything we have in our daily lives, more and more people find the needs of learning software programming, even to just learn a bit in order to understand better of world around. For example, more children in various countries are required to learn of software programming. For adults, people from other professionals day by day find more needs to know more of software programming. And in recent years, we see various programming languages trying to expand their female programmers. For example, rails girls, django girls. Python author Guido advocated quite a lot for this. How we teach programming to these people? We need a broader language. We can not teach programming like we used to do in CS department of universities, strictly from machine perspectives. We need to make it simpler, make it across. We need to use a language that can relate to their experiences in other fields. Life Center can unite all fields. We human beings are recognizing and working with life  centers every day. We can perceive every field of walks in term of life centers. And CS is essentially about knowledge of Life Center. It models life centers, it programs life centers. What you learned in CS as science of life centers can be of tremendous help to other fields. So education wise, using the concept of Life Center has very important meaning for CS.
+
+
+Below I quote directly from Life Framework essay:
+
+Originally there is only one pitch darkness and stillness. Then there is movement. As it moves faster, it splits into many parts, which we can call life centers as life is born from that splitting. Life centers forming life centers, and they compose and interact. In this life system, absolute and relative are manifested at the same time. Absolute is the absolute stillness. It is the thing that never changes. Relative is the relative dynamic evolving process. This process is the activity of living. Life is moving fast, however, the original complete stillness and equality are always here. So we have the phenomena of life, in which equality is manifested as diversity, perfection is manifested as limitation, absolute is manifested as relative. The same, impermanence is the only way for permanence to manifest itself and also have life. Or we can say heaven on earth, life manifests different forms. So even we are separate as life centers, we are not separated.
+
+We will talk more about absolute, relative, equality things when we talk about how Life Center is applied to fields like Education and Management. In this essay, with Life Center applied to CS/Programming, we will be more focused on how to split into different life centers, and how life centers communicate and interact with each other, how they can be composed together in various ways to construct a big life system, the software system that can meet the demands. 
+
+
 
 **Life Centers are about ownership and independence; about trust and carrying out responsibilities; about sensing of surrounding context,  adapting and evolving, re-arranging to meet the external environment. Life Centers are flowing, never fixated, responding to life and generating life, splitting into smaller life centers, forming various layers, evolving into a complex yet beautiful system with a high degree of life. Life Centers are often repetitive, and embedded, and they usually have some very distinct structures. Life centers work with each other to form bigger life centers. Life Centers are independent and thus discrete and parallel. We, human beings, as life centers ourselves, enjoying grasping the art of sensing life and creating life. Computer Science or Software Programming, is particularly the science studying these discrete life centers, how to model them, how they interact, and how to create them and evolve them.**
 
@@ -23,9 +50,11 @@ In this document, I am going to use CS/Software Programming interchangeably, wit
 
 # The knowledge about Life Centers for CS/Software Programming
 
+Apart from what is said above regarding why Life Center for CS, here I offer more reasons. 
+
 When you perceive programming at the life center level, it is very easy to see universal things in different subjects of programming. What you learned from one subject can be easily applied to another subject. 
 
-For a simple example, list is about a list of life centers, which can be sorted or reversed. Treating string as a list of characters, string of words can be reversed and then reverse each word.  
+For a simple example, list is about a list of life centers, which can be sorted or reversed. If you treat string as a list of characters, then you can work with string using list. Or you can treat a sentence as a list of words, reverse them using list operations.  
 
 Numbers of life centers are usually very limited. So if you work based on life centers, you reduce a lot of unnecessary computation. And evaluated from life center concepts, you can easily see if your modeling has redundant info and thus can be further improved. 
 
@@ -60,18 +89,26 @@ However, if on the machine level, e.g. in memory, there is only two data structu
 
 List(array, set, linked list, stack, queue), map(hash, associative array, hash table) are only interested with grouping of life centers (with or without orders). Graph (including trees) are interested in relations among life centers. Basic values of life center are value of the basic units: number, string, boolean (normally this is for logic instead of data), datetime and so on (But the most important and common are number and string).
 
-When programming in the human world, these data structures can be quite sufficient in modeling various things, although more abstract layers can be built on top of them.
+When programming with life centers, these data structures can be quite sufficient in modeling various things, although more abstract layers can be built on top of them, such as various structures we can do with OOP (Object Oriented Programming). 
+
+
+So you can see from Life Center perspective, it is easy to understand why we have these basic data structures, and you understand how each of them work with life centers. 
+
+When we teach programming to a much larger group of people than CS major college students, such as other professionals, children, females, and so on, talking in term of life centers help them receive the knowledge. 
+
 
 Hash vs. Bloom filter: Shifting of space/time, and also with some sacrifice of accuracy (reduced info stored).
 
 
 ## Relational, OO, XML or JSON Document
 
+When it comes to modeling of life center itself, through many years, we developed several ways to model them, such as Relational, OO, XML or JSON Document, and so on. 
+
 Relational model is mainly from storing and querying perspective, It needs to store data flatly, so it finds entities, and their relations, storing each of them in a table, and use foreign key to reference them. Nosql, however, thinks in a lot of cases some entities don't need to occupy a special table. They can just get embedded inside other entities, and nosql probably already don't need to be that flat.
 
 Relational model, from its initial design goal, is for performance and integrity, although a lot of integrity stuff can be relaxed or done by code.
 
-Document like xml, json or yaml, are essentially a human perspective. Thus it would be really inconvenient to use id and to reference to other documents. So mostly smaller entities just get embedded in the documents, and you can use programming logic to do a lot of integrity checking. And you can do the query on documents as well. We notice that XML has tree like structure, maybe it is because human mind is specially tuned toward tree like structure, at least it is easier to hold in memory and reason about. Later in Life Centers in Knowledge Engine section I will cover this.
+Document like xml, json or yaml, are essentially a human perspective. Thus it would be really inconvenient to use id and to reference to other documents. So mostly smaller entities just get embedded in the documents, and you can use programming logic to do a lot of integrity checking. And you can do the query on documents as well. We notice that XML has tree like structure, maybe it is because human mind is specially tuned toward tree like structure, at least it is easier to hold in memory and to reason about. Later in Life Centers in Knowledge Engine section I will cover this.
 
 Object model, needs to associate a relation with an object, since it is not from storage perspective anymore. It is from human perspective. Sometimes, you might need to put the relation in both objects (the two entities holding that relation) if there is such business logic needed. Redundant? Not really, since it is not storage/data perspective, it is from function perspective. But putting function associated with relation in both entities can be not that KISS to many people. So you can create a function (or in java a system level class with static methods that are actually just functions).
 
@@ -79,9 +116,9 @@ Object can have redundancy, since object is actually a virtual layer instead of 
 
 In oo model, you need to have clear life centers. So usually you make one entity of a relation the major center, and the other affiliated. Such as in Knowledge Engine, snippet has functions to update its tags. Potentially you can also add a function to the tag to get all snippets of a tag. But more KISS way is to make that a query, e.g. to query all snippets of a tag.
 
-So OOP was regarded like the Bible for decades in the past, which turned out to be just a hype. OO is a bit off, and doesn't actually model well. To do effective design in programming, you can just focus on centers with properties to change. e.g. data/states, how they should be changed, and parallel such change with time. The key is telling a good story. 
+So OOP was regarded like the Bible for decades in the past, which turned out to be just a hype. OO is a bit off, and doesn't actually model well. To do effective design in programming, you can just focus on life centers with properties to change. e.g. data/states, how they should be changed, and parallel such change with time. The key is telling a good story. We need life centers, not objects. When you tell good stories,  you have good life centers. 
 
-What OO are thinking should actually be done by agents, the actor model. For example, like in the airport, the conveyor belt just carry the items of baggage so people know to go there to find their baggage. To model it with programming, you just make an artifact like the conveyor belt and put people's baggage (in digital form of course) on it. You don't need an agent-like object to model the conveyor belt. People, however, are like agents, and can walk around and respond to things. JINI, the idea of flying objects, is actually about agent.
+What OO are trying to model should actually be modeled by "agent", the actor model. For example, like in the airport, the conveyor belt just carry the items of baggage so people know to go there to find their baggage. To model it with programming, you just make an artifact like the conveyor belt and put people's baggage (in digital form of course) on it. You don't need an agent-like object to model the conveyor belt. People, however, are like agents, and can walk around and respond to things. JINI, the idea of flying objects, is actually about agent.
 
 So xml and OO as life center models are not quite the same. XML has attributes, which function very much like tag (tag as the web2.0 tag) so u can select elements based on attributes. Also u can have an xml without schema, this is quite like [Properties patterns](http://steve-yegge.blogspot.com/2008/10/universal-design-pattern.html), where you can just have an object without having to define the class (the so called object template). Also xml don't quite have map data type (attributes cannot have complex values).
 
@@ -106,14 +143,14 @@ TODO:
 
 Relational db tables can have inheritance, letting the child tables adding extra fields, but foreign key referencing parent's id; markup can have inheritance, to replace parts of the base markup, or to add extra. Object can have inheritance too, just don't overuse it (or avoid if u can) because inheritance brings complexity.
 
-If data has inheritance, maybe then it is natural to use inheritance for objects?
+When do we need to use inheritance for objects? If data has inheritance, maybe it is then natural to use inheritance for objects?
 
 
 #### **Understand the abstract modeling of various programming languages**
 
 [Properties patterns](http://steve-yegge.blogspot.com/2008/10/universal-design-pattern.html) embodied by Lua and Javascript. Lua is also a language that uses the Properties Pattern as its central design. Its central Table structure is remarkably similar to JavaScript's built-in Object, and Lua also uses prototypes rather than classes.
 
-Python or Java, which one is the language for the web?
+Python or Java, which one is the language for the web? If we understand web as the human end of software programming, where various domain logic or business logic reside, python is a much better programming language for people to work with various human domains, to explore, to prototype, to iterate, to glue things or coordinate things together. 
 
 Scripting languages work with hosts' objects, and needs to work with various hosts. So no wonder scripting languages get the hang of life center modeling best. Scripting languages are usually closer to the human world, e.g. with focus on interaction of various life centers.
 
@@ -466,91 +503,4 @@ Lock and various lightweight locks
 # Case Analysis
 
 
-### Memcached:
-
-Slab_class, slab, chunk. Different life centers for data of different sizes. Repetition of life centers (slabs and chunks)
-
-
-### HDFS:
-
-In blocks. When writing, write to two other machines as well, achieve duplicated copies. 
-
-When reading, concurrent read of many blocks of a file, using MapReduce. 
-
-NameNode and DataNode
-
-NameNode has just one instance, is like a virtual layer on top of DataNode, managing DataNodes, using load balancing to assign a datanode for the client to write
-
-
-### HBase
-
-on top of HDFS
-
-HRegionServer, HRegion, HFile. 
-
-HMaster as a coordination/management layer: has info of HRegion (key ranges, on HRegionServer). Availability of HMaster: duplicated copies, managed by zookeeper, consensus to select a master. 
-
-
-### HBase vs Cassandra
-
-
-### Java Memory Model:
-
-
-# Agile Programming and Lean Practice, the evolution of life centers
-
-
-#### **Rapid Prototyping**
-
-
-#### **Refactoring**
-
-
-#### **Telling good stories**
-
-
-#### **The process of creating life**
-
-Versioning
-
-Branching
-
-CI
-
-A/B 
-
-Identify life. Iterative process to bring about life.
-
-
-# Life Centers in Knowledge Engine
-
-Knowledge Engine is essentially software about consciousness. It is a digitization of human consciousness. With the right digitization of human consciousness, we shall see revolutionary change not only in learning, teaching and knowledge management, but also in anything that is heavily involved with human consciousness, such as project management, time management, CRM, and so on.
-
-So for consciousness software, we might need an abstraction layer that is higher than the basic data structure, or even higher than the models of OO, relational or nosql. Short snippets instead are used to be the basic units our software is built upon. Tags with namespace can be used to program logics including various ways of rendering.
-
-A graph displayed like a tree by allowing storing a copy of a node in multiple places, which might be how consciousness works. The node is referenced but mind displays and accesses it like a tree.
-
-Human mind might be specially tuned toward tree like structure, at least it is easier to hold in memory and reason about.
-
-Microservices is intended to be the programming paradigm that we use to program with services of snippets, tags, and so on.
-
-For more details, please read [Microservices Architecture Design for Knowledge Engine](https://github.com/yejia/lfcs/wiki/Microservices-Architecture-Design-for-Knowledge-Engine)
-
-
-# Reading List
-
-Nature of Order: http://www.natureoforder.com/
-
-Prototype-based programming: [https://en.wikipedia.org/wiki/Prototype-based_programming](https://en.wikipedia.org/wiki/Prototype-based_programming)
-
-The Art of Computer Programming: [https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming](https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming)
-
-Gödel, Escher, Bach: An Eternal Golden Braid: [https://www.amazon.com/G%C3%B6del-Escher-Bach-Eternal-Golden/dp/0465026567](https://www.amazon.com/G%C3%B6del-Escher-Bach-Eternal-Golden/dp/0465026567)
-
-Wolfram Language: [https://en.wikipedia.org/wiki/Wolfram_Language](https://en.wikipedia.org/wiki/Wolfram_Language)
-
-A New Kind of Science: [http://www.wolframscience.com/nks/](http://www.wolframscience.com/nks/)
-
-Agent-oriented programming: [https://en.wikipedia.org/wiki/Agent-oriented_programming](https://en.wikipedia.org/wiki/Agent-oriented_programming)
-
-大型网络技术架构: [https://book.douban.com/subject/25723064/](https://book.douban.com/subject/25723064/)
+### 
