@@ -223,7 +223,7 @@ Relaxing of SOAP to REST: humans are usually part of computation, and should be 
 
 ## Layering: 
 
-As we mentioned earlier, CS/Programming is the bridge between physical world and human world, and  there are numerous layers in between. Human can create layers in a quite arbitrary way, like how they make up numerous fictional stories. Layer is universal in CS/Programming. Sometimes, they are good layers that help reduce complexity (when you have too many life centers on one layer, it might be good to look into it to see if you can separate them into two or more layers), to meet performance demands, and so on. Sometimes, people create layers that are not necessary and thus produce unnecessary complexity. 
+As we mentioned earlier, CS/Programming is the bridge between physical world and human world, and  there are numerous layers in between. Human can create layers in a quite arbitrary way, like how they make up numerous fictional stories. This is one major reason why there are so many things to learn in CS/Programming, unlike other domains such as math and physics (the physical world is quite limited, compared with human imagination). Layer is universal in CS/Programming. Sometimes, they are good layers that help reduce complexity (when you have too many life centers on one layer, it might be good to look into it to see if you can separate them into two or more layers), to meet performance demands, and so on. Sometimes, people create layers that are not necessary and thus produce unnecessary complexity. Below we give some examples of layering in CS/Programming.
 
 #### Cache: Cache is a virtual layer of virtual states.
 
@@ -245,6 +245,10 @@ Distributed data and files
 
 
 ## Partitioning: splitting of life centers
+
+What if we don’t split? For example, you can write a humongous c program for a large system putting all code into one program. You know what that is like. Having no human recognizable life center means that it is just a humongous mess, even if the program actually works. 
+
+But if you realize the system is big and you want to split, how? OOP provides some methodology in this regard, even though nowadays less and less people follow the strict OOP in their design. So what is essential in our splitting of a large life center into smaller life centers? A thorough book to read  for this is Nature of Order, which I highly recommend for software programmers. Here we will repeat the important concepts in the context of software programming. 
 
 Different centers
 
@@ -289,6 +293,8 @@ Repetition achieve redundancy: duplicated copies (cluster, backup) (for performa
 # Criteria evaluating a life system: how life centers work together to build a system of a high degree of life
 
 For a system, a higher degree of life usually mean that it performs faster, can respond to higher demands or more varieties of demands, which for software system translate to Performance, Availability, Scalability, and Extensibility.
+
+Under each category of above, we will see how what we have learned about life centers such as layering, partitioning, repeating and embedding can be used to accomplish these goals, building a software system that is more full of life, or have a higher degree of life. 
 
 ## How they perform under a high volume of concurrent requests
 
