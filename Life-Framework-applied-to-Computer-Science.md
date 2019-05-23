@@ -223,6 +223,7 @@ Relaxing of SOAP to REST: humans are usually part of computation, and should be 
 
 ## Layering: 
 
+As we mentioned earlier, CS/Programming is the bridge between physical world and human world, and  there are numerous layers in between. Human can create layers in a quite arbitrary way, like how they make up numerous fictional stories. Layer is universal in CS/Programming. Sometimes, they are good layers that help reduce complexity (when you have too many life centers on one layer, it might be good to look into it to see if you can separate them into two or more layers), to meet performance demands, and so on. Sometimes, people create layers that are not necessary and thus produce unnecessary complexity. 
 
 #### Cache: Cache is a virtual layer of virtual states.
 
