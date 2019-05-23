@@ -86,6 +86,8 @@ How can we model life centers on various layers?
 
 ## Data Structure level
 
+You use data structure mostly when you do coding. In other words, data structure is for programming with life centers. When we look at the kind of problems at hand, understanding these data structure in term of life center will help us quickly decide which data structure can be used. 
+
 Most common data structures for programming: list(array, set, linked list, stack, queue), map(hash, associative array, hash table), graph(including trees).
 
 However, if on the machine level, e.g. in memory, there is only two data structures: array and linked list (object referencing can be considered as linked list as well). Other data structures are built on top of these two basic data structures.
@@ -174,6 +176,13 @@ Microservice language like jolie makes communication protocol (http, tcp/ip...),
 # Parallel/concurrent activities and interaction among these centers. How to model them?
 
 The world is essentially parallel. However, in this parallel world, we need to guard the integrity of the data.
+
+First we need to know what can go wrong with parallel access. Well, many things can go wrong. (TODO:)
+
+Atomic operation
+Isolation level
+
+CRUD
 
 
 ## Guarding Data: ACID and BASE
