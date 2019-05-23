@@ -250,6 +250,8 @@ What if we don’t split? For example, you can write a humongous c program for a
 
 But if you realize the system is big and you want to split, how? OOP provides some methodology in this regard, even though nowadays less and less people follow the strict OOP in their design. So what is essential in our splitting of a large life center into smaller life centers? A thorough book to read  for this is Nature of Order, which I highly recommend for software programmers. Here we will repeat the important concepts in the context of software programming. 
 
+Let’s get a bit philosophical here again. By splitting, the whole fall into parts. However, we create the parts for the purpose of better accomplishing the purpose of the whole. By splitting, there is distance between the parts, e.g. life centers. So there is separation, that separation is needed for a better whole. So for example, we need strong objects that are independent, reliable and also have good interface that other objects know how to play with them (For that purpose, certain transparency is often needed, but it is transparency with layers. For example, in python, you can easily find out what other objects can do in the ipython console. Using dir method tells you what fields and methods the object has. One question mark give you the doc string of the object. Two question marks give you the source code. Python is also a very good example of strong and independent life centers. In python, we dubbed this quality as pythonic. Furthermore, if you are interested, as the programming language for human, the design of python expose a very clean and nice layer to humans. ) So you see, separation is for connecting back, for playing better with others, for serving the whole. How these paradoxical qualities fit together so nicely together? It is has been so hard for individuals in western and eastern cultures to balance individuality and collective. However, through life center, we are able to look deeper into such relationships and such understanding helps us “play“ better. 
+
 Different centers
 
 App
@@ -518,7 +520,11 @@ Lock and various lightweight locks
 
 **Rich vs Anemic Domain Model：**
 
+So you see by understanding better of life centers, we can easily apply properties of life centers to solve issues of distributed system. Indeed, all topics of distributed system can be understood through life center. Actually all topics of CS can be understood through life center. 
 
+# Agile Programming and Lean Startup
+
+We can understand Agile Programming and Lean Startup as a process of creating life centers and life systems. By understanding through Life Center, you can easily put various kinds of Agile Programming and Lean Startup methodologies into your mind. 
 # Case Analysis
 
 
