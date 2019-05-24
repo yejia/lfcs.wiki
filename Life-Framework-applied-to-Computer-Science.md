@@ -520,11 +520,16 @@ Lock and various lightweight locks
 
 **Rich vs Anemic Domain Model：**
 
-So you see by understanding better of life centers, we can easily apply properties of life centers to solve issues of distributed system. Indeed, all topics of distributed system can be understood through life center. Actually all topics of CS can be understood through life center. 
+So you see by understanding better of life centers, we can easily apply properties of life centers to solve issues of distributed system. And you can see how performance, availability, scalability, extensibility can all be achieved by applying principles we learned about life centers: layering, splitting, repetition, and essentially what life centers we need and how to model them. Indeed, all topics of distributed system can be understood through life center. Actually all topics of CS can be understood through life center. 
 
 # Agile Programming and Lean Startup
 
 We can understand Agile Programming and Lean Startup as a process of creating life centers and life systems. By understanding through Life Center, you can easily put various kinds of Agile Programming and Lean Startup methodologies into your mind. 
+
+If we understand software programming as a process of creating life (it interacts with many lives— people, at least you will agree with this), it is certainly about how to find those life centers you need, from the big ones to the smaller ones on various layers, layers close to human beings, layers close to machines. How do you build such a big system of life? (Very often it is big and complex.) You build it like an artist. First trying to find the big centers and working through it iteratively. It is a very free activity and you have to guide yourself with your heart. No agile programming methodology will be sufficient for you, there are way too many kinds of software (if we understand truly what software is, it is easy to see why there are so many kinds of software. There are multitudes of life forms, so there are multitudes of software. ) instead of trying to memorize all various agile programming methodology, you only need to grasp a few principles of life and then you shall be able to apply them to zillions of life situations. 
+
+First of all, is there a need for the software you are trying to build? You are creating a life, so there there should be reasons for its existence. This might remind you how people try to find their meanings of life. Everyone wants to feel a sense of purpose, don’t they? If we want to build a software that has a high degree of life, it should be useful to many people, in many situations. 
+
 # Case Analysis
 
 
